@@ -33,6 +33,14 @@ const projects = [
     tech: ['React.Js', 'TailwindCSS', 'Node.js',"PostgreSql"],
     github: 'https://github.com/qaisirnaseer302/pose-Mate',
   },
+    {
+    number: '05',
+    title: 'Feedback System',
+    label: 'Community · Web app',
+    description: 'It is a feedback system designed for my university to evaluate teachers based on their performances and students feedback and annouce a teacher with best rating weekly. ',
+    tech: ['React.Js', 'TailwindCSS', 'Node.js',"PostgreSql","AWS","Neon DB"],
+    github: 'https://github.com/qaisirnaseer302/feedback-system',
+  },
 ];
 
 const Projects = () => (
