@@ -15,7 +15,7 @@ const stages = [
     label: 'Make it work',
     description: 'Connect the interface to dependable services, APIs, and modular application logic.',
     icon: <FiServer aria-hidden="true" />,
-    skills: ['Node.js', 'Python', 'GraphQL', 'Microservices'],
+    skills: ['Node.js', 'Python', 'GraphQL', 'Microservices',"Background Jobs"],
   },
   {
     id: 'data',
