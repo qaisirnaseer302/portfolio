@@ -34,6 +34,14 @@ const stages = [
     skills: ['Git', 'Linux', 'Docker', 'CI/CD fundamentals', 'GitHub Actions'],
   },
   {
+    id: 'Ai integration',
+    title: 'Improve with Ai',
+    label: 'Manage effortlessly',
+    description: 'Integrate Ai agents and models for modern systems',
+    icon: <FiGitBranch aria-hidden="true" />,
+    skills: ["python","LLM","Ai Agents","RAG"],
+  },
+  {
     id: 'mobile',
     title: 'Mobile apps',
     label: 'Take it further',
