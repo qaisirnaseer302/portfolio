@@ -1,113 +1,72 @@
-import { FiCheck, FiCode, FiDatabase, FiGitBranch, FiPackage, FiServer, FiSmartphone } from 'react-icons/fi';
+import { FiCode, FiDatabase, FiGitBranch, FiLayers, FiServer, FiSmartphone, FiTerminal } from 'react-icons/fi';
+import { SiDocker, SiFlutter, SiGithub, SiJavascript, SiMongodb, SiReact } from 'react-icons/si';
 
-const stages = [
-  {
-    id: 'foundations',
-    title: 'Interface foundations',
-    label: 'Build the experience',
-    description: 'Turn ideas into responsive, accessible interfaces that feel at home on every screen.',
-    icon: <FiCode aria-hidden="true" />,
-    skills: ['HTML & CSS', 'JavaScript', 'React', 'Tailwind CSS', 'Bootstrap'],
-  },
-  {
-    id: 'backend',
-    title: 'Backend & APIs',
-    label: 'Make it work',
-    description: 'Connect the interface to dependable services, APIs, and modular application logic.',
-    icon: <FiServer aria-hidden="true" />,
-    skills: ['Node.js', 'Python', 'GraphQL', 'Microservices'],
-  },
-  {
-    id: 'data',
-    title: 'Data foundations',
-    label: 'Give data a home',
-    description: 'Choose practical storage for relational data, documents, and fast-moving workloads.',
-    icon: <FiDatabase aria-hidden="true" />,
-    skills: ['MongoDB', 'MySQL', 'PostgreSQL', 'Redis'],
-  },
-  {
-    id: 'delivery',
-    title: 'Build & delivery',
-    label: 'Ship with confidence',
-    description: 'Keep code organized and move projects from a local setup toward reliable releases.',
-    icon: <FiGitBranch aria-hidden="true" />,
-    skills: ['Git', 'Linux', 'Docker', 'CI/CD fundamentals', 'GitHub Actions'],
-  },
-  {
-    id: 'mobile',
-    title: 'Mobile apps',
-    label: 'Take it further',
-    description: 'Carry the same product thinking into cross-platform mobile experiences.',
-    icon: <FiSmartphone aria-hidden="true" />,
-    skills: ['Flutter', 'Dart'],
-  },
-];
-
-const pipeline = [
-  { label: 'Code', icon: <FiCode aria-hidden="true" /> },
-  { label: 'Version', icon: <FiGitBranch aria-hidden="true" /> },
-  { label: 'Build', icon: <FiPackage aria-hidden="true" /> },
-  { label: 'Deploy', icon: <FiServer aria-hidden="true" /> },
+const skills = [
+  { name: 'React', icon: <SiReact />, className: 'skill-node-react skill-react' },
+  { name: 'JavaScript', icon: <SiJavascript />, className: 'skill-node-javascript skill-javascript' },
+  { name: 'MongoDB', icon: <SiMongodb />, className: 'skill-node-mongodb skill-mongodb' },
+  { name: 'Docker', icon: <SiDocker />, className: 'skill-node-docker skill-docker' },
+  { name: 'GitHub', icon: <SiGithub />, className: 'skill-node-github skill-github' },
+  { name: 'Node.js', icon: <FiServer />, className: 'skill-node-node skill-nodejs' },
+  { name: 'Flutter', icon: <SiFlutter />, className: 'skill-node-flutter skill-flutter' },
+  { name: 'Databases', icon: <FiDatabase />, className: 'skill-node-database skill-database' },
+  { name: 'Git', icon: <FiGitBranch />, className: 'skill-node-git skill-git' },
 ];
 
 const Skills = () => (
-  <section id="skills" className="section skills-section">
+  <section id="skills" className="section skills-section skill-network-section">
     <div className="container">
-      <div className="section-heading reveal">
-        <span className="eyebrow">Tools of the trade</span>
-        <h2>A skill set with<br /><span className="text-accent">room to grow.</span></h2>
-        <p>Explore the tools I use to move from the first interface to a finished, working product.</p>
+      <div className="skill-network-heading reveal">
+        <span className="eyebrow">THE TOOLKIT</span>
+        <h2>One skill set.<br />Every layer connected.</h2>
+        <p>From the first interface to a reliable release, these are the tools I use to build complete products.</p>
       </div>
 
-      <div className="roadmap-intro reveal">
-        <span className="roadmap-status"><span aria-hidden="true" /> MY DEVELOPMENT ROADMAP</span>
-        <span className="roadmap-hint">Choose a milestone to jump ahead <span aria-hidden="true">↓</span></span>
-      </div>
+      <div className="skill-network reveal" aria-label="Technical skills network">
+        <svg className="skill-network-lines skill-network-lines-desktop" viewBox="0 0 1080 610" aria-hidden="true">
+          <path d="M540 305 C470 230 350 160 248 90" />
+          <path d="M540 305 C540 230 540 145 540 90" />
+          <path d="M540 305 C610 230 735 155 832 90" />
+          <path d="M540 305 C650 305 820 305 952 304" />
+          <path d="M540 305 C650 365 790 430 882 472" />
+          <path d="M540 305 C620 395 660 475 712 540" />
+          <path d="M540 305 C460 395 420 475 368 540" />
+          <path d="M540 305 C430 365 290 430 198 472" />
+          <path d="M540 305 C430 305 260 305 128 304" />
+        </svg>
 
-      <nav className="roadmap-nav reveal" aria-label="Skill roadmap milestones">
-        {stages.map((stage, index) => (
-          <a className="roadmap-nav-link" href={`#roadmap-${stage.id}`} key={stage.id}>
-            <span className="roadmap-nav-number">{String(index + 1).padStart(2, '0')}</span>
-            <span>{stage.title}</span>
-          </a>
-        ))}
-      </nav>
+        <svg className="skill-network-lines skill-network-lines-mobile" viewBox="0 0 440 580" aria-hidden="true">
+          <path d="M220 290 C175 220 130 150 73 59" />
+          <path d="M220 290 C220 220 220 130 220 59" />
+          <path d="M220 290 C265 220 310 150 367 59" />
+          <path d="M220 290 C275 290 320 290 367 177" />
+          <path d="M220 290 C265 350 320 410 367 295" />
+          <path d="M220 290 C265 375 320 430 367 413" />
+          <path d="M220 290 C175 375 120 430 73 413" />
+          <path d="M220 290 C175 350 120 410 73 295" />
+          <path d="M220 290 C165 290 120 290 73 177" />
+        </svg>
 
-      <div className="skills-roadmap">
-        {stages.map((stage, index) => (
-          <article className="roadmap-step" id={`roadmap-${stage.id}`} key={stage.id}>
-            <span className="roadmap-marker" aria-hidden="true">{String(index + 1).padStart(2, '0')}</span>
-            <div className="roadmap-card reveal">
-              <div className="roadmap-card-top">
-                <span className="roadmap-icon">{stage.icon}</span>
-                <span className="roadmap-label">{stage.label}</span>
-              </div>
-              <h3>{stage.title}</h3>
-              <p>{stage.description}</p>
-              <ul className="roadmap-skills" aria-label={`${stage.title} skills`}>
-                {stage.skills.map((skill) => <li className="roadmap-skill" key={skill}>{skill}</li>)}
-              </ul>
-            </div>
-          </article>
-        ))}
-      </div>
+        <div className="skill-hub" aria-label="Full stack development">
+          <span className="skill-hub-icon"><FiCode /></span>
+          <strong>Full<span>stack</span></strong>
+          <small>idea to release</small>
+        </div>
 
-      <div className="roadmap-finish reveal">
-        <div className="roadmap-finish-copy">
-          <span className="roadmap-finish-icon"><FiCheck aria-hidden="true" /></span>
-          <div>
-            <strong>From first commit to final release</strong>
-            <p>Small, reliable steps make better things possible.</p>
+        {skills.map((skill) => (
+          <div className={`skill-node ${skill.className}`} key={skill.name}>
+            <span className="skill-node-icon" aria-hidden="true">{skill.icon}</span>
+            <strong>{skill.name}</strong>
           </div>
-        </div>
-        <div className="pipeline-track" aria-label="Code, version, build, deploy">
-          {pipeline.map((step) => (
-            <div className="pipeline-node" key={step.label}>
-              <span className="pipeline-icon">{step.icon}</span>
-              <span>{step.label}</span>
-            </div>
-          ))}
-        </div>
+        ))}
+      </div>
+
+      <div className="skill-network-caption reveal" aria-label="Skill areas">
+        <span><FiLayers aria-hidden="true" /> Frontend</span>
+        <span><FiTerminal aria-hidden="true" /> Backend</span>
+        <span><FiDatabase aria-hidden="true" /> Data</span>
+        <span><FiGitBranch aria-hidden="true" /> Delivery</span>
+        <span><FiSmartphone aria-hidden="true" /> Mobile</span>
       </div>
     </div>
   </section>

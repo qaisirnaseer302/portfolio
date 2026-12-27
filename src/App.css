@@ -100,6 +100,185 @@
 .pipeline-foot span { color: var(--green); }
 .skill-note { margin: 24px 0 0; color: var(--muted); font-size: .75rem; }
 
+.skill-network-section { background: var(--page); }
+.skill-network-heading { max-width: 650px; margin: 0 auto 18px; text-align: center; }
+.skill-network-heading .eyebrow { justify-content: center; }
+.skill-network-heading h2 { margin: 10px 0 12px; font-size: clamp(2.35rem, 5vw, 4.1rem); line-height: 1.08; }
+.skill-network-heading p { max-width: 560px; margin: 0 auto; font-size: 1.02rem; line-height: 1.75; }
+.skill-network {
+  position: relative;
+  width: min(1080px, 100%);
+  height: 610px;
+  margin: 10px auto 0;
+}
+.skill-network-lines {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+.skill-network-lines-mobile { display: none; }
+.skill-network-lines path {
+  fill: none;
+  stroke: color-mix(in srgb, var(--green) 72%, var(--ink));
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-dasharray: 7 8;
+  opacity: .85;
+  vector-effect: non-scaling-stroke;
+  animation: skill-line-flow 10s linear infinite;
+}
+@keyframes skill-line-flow { to { stroke-dashoffset: -60; } }
+.skill-hub {
+  position: absolute;
+  z-index: 3;
+  top: 50%;
+  left: 50%;
+  display: grid;
+  width: 200px;
+  height: 200px;
+  place-content: center;
+  transform: translate(-50%, -50%);
+  border: 1px solid color-mix(in srgb, var(--ink) 8%, var(--line));
+  border-radius: 50%;
+  text-align: center;
+  background:
+    radial-gradient(circle at 50% 38%, color-mix(in srgb, var(--surface) 96%, var(--green) 4%), var(--surface) 72%);
+  box-shadow: 0 22px 60px color-mix(in srgb, var(--ink) 12%, transparent), inset 0 0 50px color-mix(in srgb, var(--green) 5%, transparent);
+}
+.skill-hub-icon { display: none; }
+.skill-hub strong {
+  color: var(--green);
+  font: 800 2.05rem/1 var(--heading);
+  letter-spacing: -.06em;
+}
+.skill-hub strong span { color: var(--ink); }
+.skill-hub small { margin-top: 18px; color: color-mix(in srgb, var(--muted) 72%, var(--accent)); font-size: .86rem; }
+.skill-node {
+  position: absolute;
+  z-index: 4;
+  display: grid;
+  width: 106px;
+  height: 102px;
+  place-content: center;
+  border: 1px solid color-mix(in srgb, var(--ink) 9%, var(--line));
+  border-radius: 16px;
+  text-align: center;
+  background: color-mix(in srgb, var(--surface) 94%, transparent);
+  box-shadow: 0 14px 34px color-mix(in srgb, var(--ink) 9%, transparent);
+  backdrop-filter: blur(8px);
+  transition: transform 220ms ease, border-color 220ms ease, box-shadow 220ms ease;
+}
+.skill-node:hover {
+  transform: translateY(-7px) rotate(-2deg);
+  border-color: color-mix(in srgb, var(--green) 70%, var(--line));
+  box-shadow: 0 18px 38px color-mix(in srgb, var(--ink) 13%, transparent), 0 0 24px color-mix(in srgb, var(--green) 12%, transparent);
+}
+.skill-node-icon { display: grid; height: 38px; place-items: center; color: var(--green); }
+.skill-node-icon svg { width: 25px; height: 25px; }
+.skill-react .skill-node-icon { color: #61dafb; }
+.skill-javascript .skill-node-icon { color: #f7df1e; }
+.skill-mongodb .skill-node-icon { color: #47a248; }
+.skill-docker .skill-node-icon { color: #2496ed; }
+.skill-github .skill-node-icon { color: #24292f; }
+:root[data-theme='dark'] .skill-github .skill-node-icon { color: #f0f6fc; }
+.skill-nodejs .skill-node-icon { color: #5fa04e; }
+.skill-flutter .skill-node-icon { color: #54c5f8; }
+.skill-database .skill-node-icon { color: #8b5cf6; }
+.skill-git .skill-node-icon { color: #f05032; }
+.skill-node strong { max-width: 116px; color: var(--ink); font: 700 .82rem/1.25 var(--heading); }
+.skill-node-react { top: 24px; left: calc(50% - 68px); }
+.skill-node-javascript { top: 24px; left: 180px; }
+.skill-node-mongodb { top: 24px; right: 180px; }
+.skill-node-docker { top: 238px; right: 60px; }
+.skill-node-github { right: 130px; bottom: 72px; }
+.skill-node-node { right: 300px; bottom: 4px; }
+.skill-node-flutter { left: 300px; bottom: 4px; }
+.skill-node-database { left: 130px; bottom: 72px; }
+.skill-node-git { left: 60px; top: 238px; }
+.skill-network-caption {
+  display: flex;
+  width: min(760px, 100%);
+  align-items: center;
+  justify-content: center;
+  gap: 28px;
+  margin: 0 auto;
+  padding-top: 4px;
+  color: var(--muted);
+}
+.skill-network-caption span { display: inline-flex; align-items: center; gap: 7px; font: 500 .68rem var(--mono); text-transform: uppercase; letter-spacing: .06em; }
+.skill-network-caption svg { width: 13px; color: var(--green); }
+
+@media (max-width: 820px) {
+  .skill-network-heading h2 { font-size: clamp(2.15rem, 12vw, 3.2rem); }
+  .skill-network-heading p { max-width: 430px; font-size: .94rem; }
+  .skill-network {
+    display: grid;
+    width: min(440px, 100%);
+    height: 580px;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(4, 118px);
+    gap: 12px 10px;
+    align-items: center;
+    justify-items: center;
+    margin-top: 24px;
+  }
+  .skill-network-lines-desktop { display: none; }
+  .skill-network-lines-mobile {
+    display: block;
+    left: 50%;
+    width: min(440px, 100%);
+    transform: translateX(-50%);
+  }
+  .skill-hub {
+    position: absolute;
+    z-index: 3;
+    top: 50%;
+    left: 50%;
+    width: 150px;
+    height: 150px;
+    transform: translate(-50%, -50%);
+  }
+  .skill-hub strong { font-size: 1.55rem; }
+  .skill-hub small { margin-top: 10px; font-size: .68rem; }
+  .skill-node {
+    position: relative;
+    top: auto;
+    right: auto;
+    bottom: auto;
+    left: auto;
+    width: 112px;
+    height: 106px;
+  }
+  .skill-node-icon { height: 32px; }
+  .skill-node-icon svg { width: 21px; height: 21px; }
+  .skill-node strong { max-width: 96px; font-size: .68rem; }
+  .skill-node-javascript { grid-column: 1; grid-row: 1; }
+  .skill-node-react { grid-column: 2; grid-row: 1; }
+  .skill-node-mongodb { grid-column: 3; grid-row: 1; }
+  .skill-node-git { grid-column: 1; grid-row: 2; }
+  .skill-node-docker { grid-column: 3; grid-row: 2; }
+  .skill-node-database { grid-column: 1; grid-row: 3; }
+  .skill-node-github { grid-column: 3; grid-row: 3; }
+  .skill-node-flutter { grid-column: 1; grid-row: 4; }
+  .skill-node-node { grid-column: 3; grid-row: 4; }
+  .skill-network-caption { gap: 14px; }
+  .skill-network-caption span { font-size: .58rem; }
+}
+
+@media (max-width: 460px) {
+  .skill-network {
+    width: min(360px, 100%);
+    height: 540px;
+    grid-template-rows: repeat(4, 108px);
+  }
+  .skill-hub { width: 132px; height: 132px; }
+  .skill-hub strong { font-size: 1.38rem; }
+  .skill-node { width: 96px; height: 96px; border-radius: 12px; }
+  .skill-node strong { max-width: 84px; font-size: .62rem; }
+}
+
 .projects-section { background: var(--surface); transition: background 250ms ease; }
 .project-list { border-top: 1px solid var(--line); }
 .project-item { display: grid; grid-template-columns: 65px minmax(0, 1fr) 1.1fr 44px; gap: 26px; align-items: center; padding: 32px 0; border-bottom: 1px solid var(--line); transition: padding 260ms ease; }
